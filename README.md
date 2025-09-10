@@ -6,13 +6,13 @@
 💼 &nbsp;I’m now actively looking for opportunities as a **full-stack developer** or **junior web developer**. \
 ✉️ &nbsp;You can email me at navales.johnlouie18@gmail.com or louienvls09@gmail.com.
 
-[![Visit Counter](https://komarev.com/ghpvc/?username=johnlouie09&style=for-the-badge&color=3bcdeb)](https://komarev.com/ghpvc/?username=johnlouie09&style=for-the-badge&color=3bcdeb)
+[![Visit Counter](https://komarev.com/ghpvc/?username=johnlouie-navales&style=for-the-badge&color=3bcdeb)](https://komarev.com/ghpvc/?username=johnlouie-navales&style=for-the-badge&color=3bcdeb)
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 ### 🌟 &nbsp;Featured GitHub Repositories
 
-[![YOUTH Platform](https://github-readme-stats.vercel.app/api/pin/?username=johnlouie09&repo=youth&theme=tokyonight)](https://github.com/johnlouie09/youth)
+[![YOUTH Platform](https://github-readme-stats.vercel.app/api/pin/?username=johnlouie-navales&repo=youth&theme=tokyonight)](https://github.com/johnlouie-navales/youth)
 
 ### 🛠 &nbsp;Tech Stack
 
@@ -39,25 +39,25 @@
 
 ## 📊 GitHub Stats:
 
-![Github Stats](https://github-readme-stats.vercel.app/api?username=johnlouie09&show_icons=true&bg_color=00000000&theme=github_dark)
-![GitHub Streak](https://streak-stats.demolab.com?user=johnlouie09&theme=github-dark-blue&currStreakNum=FFD700&currStreakLabel=FFA500&sideLabels=FFA500&background=45%2C00000000%2C00000000) <br>
+![Github Stats](https://github-readme-stats.vercel.app/api?username=johnlouie-navales&show_icons=true&bg_color=00000000&theme=github_dark)
+![GitHub Streak](https://streak-stats.demolab.com?user=johnlouie-navales&theme=github-dark-blue&currStreakNum=FFD700&currStreakLabel=FFA500&sideLabels=FFA500&background=45%2C00000000%2C00000000) <br>
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=johnlouie09&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=20&bg_color=00000000" 
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=johnlouie-navales&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=20&bg_color=00000000" 
   height="350"
   />
   
 ### 🏆 GitHub Trophies
-![Github Trophies](https://github-profile-trophy.vercel.app/?username=johnlouie09&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
+![Github Trophies](https://github-profile-trophy.vercel.app/?username=johnlouie-navales&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
 
 ### 🌟 Contributions
 
-![Graph](https://github-readme-activity-graph.vercel.app/graph?username=johnlouie09&&bg_color=0d1117&color=ffffff&line=00b3ff&point=f9fafa&area=true)
+![Graph](https://github-readme-activity-graph.vercel.app/graph?username=johnlouie-navales&&bg_color=0d1117&color=ffffff&line=00b3ff&point=f9fafa&area=true)
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
 | ✍️ Random Dev Quote                                                               | 🔝 Top Contributed Repo                                                                                                                      |
 | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![Quotes](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical) | ![Top contributed](https://github-contributor-stats.vercel.app/api?username=johnlouie09&limit=5&theme=dark&combine_all_yearly_contributions=true) |
+| ![Quotes](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical) | ![Top contributed](https://github-contributor-stats.vercel.app/api?username=johnlouie-navales&limit=5&theme=dark&combine_all_yearly_contributions=true) |
 
 ---
 ### 📫 &nbsp; How to reach me:
