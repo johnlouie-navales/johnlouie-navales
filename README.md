@@ -1,12 +1,16 @@
 
-### <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> Hello there !
-### 👨🏻‍💻 &nbsp;About Me
+### <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> Hi, I'm John Louie Navales 👋
+### **Full-Stack Web Developer | AI Integration Engineer | Computer Science Instructor**
 
-🎓 &nbsp;I’m a recent graduate with a **Bachelor of Science in Computer Science** from [ACLC Iriga](https://github.com/aclc-iriga). \
-💼 &nbsp;I’m now actively looking for opportunities as a **full-stack developer** or **junior web developer**. \
-✉️ &nbsp;You can email me at navales.johnlouie18@gmail.com or louienvls09@gmail.com.
+I build scalable B2B web applications, custom CRMs, and production AI Voice/SMS automation pipelines using **Laravel, Vue.js, Twilio, and Retell AI**.
+
+- 🔭 **What I Build:** Multi-tenant CRMs, RESTful APIs, staggered queue workflows, and two-way AI voice/SMS agents with direct webhook logging.
+- 👨‍🏫 **Teaching:** College-level Programming & Computer Science Instructor (OOP, Data Structures & Algorithms, Web App Development, Cloud/IoT).
+- 📫 **Reach me:** [navales.johnlouie18@gmail.com](mailto:navales.johnlouie18@gmail.com) | [LinkedIn](https://linkedin.com/in/johnlouienavales)
 
 [![Visit Counter](https://komarev.com/ghpvc/?username=johnlouie-navales&style=for-the-badge&color=3bcdeb)](https://komarev.com/ghpvc/?username=johnlouie-navales&style=for-the-badge&color=3bcdeb)
+
+---
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
@@ -16,24 +20,25 @@
 
 ### 🛠 &nbsp;Tech Stack
 
-![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;  
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)&nbsp;
+**Backend & APIs:**
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
-![Vue](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)&nbsp;
-![Laravel](https://img.shields.io/badge/Laravel-F55247?style=for-the-badge&logo=laravel&logoColor=white)&nbsp;
+**Frontend:**
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)&nbsp;
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
+**AI & Automation:**
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+![Retell AI](https://img.shields.io/badge/Retell_AI-111111?style=for-the-badge)
+![Webhooks](https://img.shields.io/badge/Webhooks-C73A63?style=for-the-badge)
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![Github](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)&nbsp;
-
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)&nbsp;
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+**Tools & Deployment:**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
