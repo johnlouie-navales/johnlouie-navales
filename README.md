@@ -1,5 +1,5 @@
 
-### <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> Hi, I'm John Louie Navales 👋
+### <img alt="handwavegif" src="https://user-images.githubusercontent.com/39513876/112366216-8cfe7400-8cfe-11eb-8116-7d3dbae20e97.gif" width='40' align="left"/> Hi, I'm John Louie Navales!
 ### **Full-Stack Web Developer | AI Integration Engineer | Computer Science Instructor**
 
 I build scalable B2B web applications, custom CRMs, and production AI Voice/SMS automation pipelines using **Laravel, Vue.js, Twilio, and Retell AI**.
